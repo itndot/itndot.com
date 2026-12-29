@@ -34,7 +34,7 @@
   box.className='consent-bar';
   box.setAttribute('role','dialog');
   box.setAttribute('aria-label','Visit analytics');
-  box.innerHTML='<p>We would like to enable Yandex Metrica to see which pages are useful. Session recording and form contents are not used. The site works fully without it. <a href="https://itndot.ru/privacy/">Learn more</a>.</p>'
+  box.innerHTML='<p>We would like to enable Yandex Metrica to see which pages are useful. Session recording and form contents are not used. The site works fully without it. <a href="/privacy/">Learn more</a>.</p>'
    +'<div><button type="button" class="button primary" data-consent="granted">Allow</button>'
    +'<button type="button" class="button secondary" data-consent="denied">Decline</button></div>';
   box.addEventListener('click',event=>{
