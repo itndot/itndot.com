@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" fill="none">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#186dde" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#10276c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".9" y2="1">
+      <stop stop-color="#c1f2ff"/>
+      <stop offset=".24" stop-color="#1978ff"/>
+      <stop offset=".6" stop-color="#07144e"/>
+      <stop offset=".83" stop-color="#1740b9"/>
+      <stop offset="1" stop-color="#48baff"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#1763ff"/>
+      <stop offset=".23" stop-color="#bdfaff"/>
+      <stop offset=".52" stop-color="#3340ff"/>
+      <stop offset=".86" stop-color="#3aa7ff"/>
+      <stop offset="1" stop-color="#e2fcff"/>
+    </linearGradient>
+    <rect id="plate" x="-240" y="-240" width="480" height="480" rx="72" transform="scale(1 .59) rotate(45)" fill="url(#glass)" stroke="url(#edge)" stroke-width="6"/>
+    <g id="layer">
+      <use href="#plate" y="20"/>
+      <use href="#plate" y="12"/>
+      <use href="#plate"/>
+    </g>
+  </defs>
+  <ellipse cx="1130" cy="480" rx="680" ry="620" fill="url(#glow)"/>
+  <g transform="translate(1160 330) rotate(-10)">
+    <use href="#layer" y="285" opacity=".66"/>
+    <use href="#layer" y="142" opacity=".84"/>
+    <use href="#layer"/>
+    <path d="m-80-55-89 55 89 55m160-110 89 55-89 55M37-88l-74 176" stroke="#d2fbff" stroke-width="23" stroke-linejoin="round"/>
+  </g>
+</svg>
